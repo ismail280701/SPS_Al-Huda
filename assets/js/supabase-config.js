@@ -4,8 +4,8 @@
  * DILARANG memasukkan Secret Key atau Service Role Key ke frontend.
  */
 window.SUPABASE_CONFIG = {
-  url: "https://euuujnjxwjvztzzprktd.supabase.co",
-  publishableKey: "sb_publishable_C0F9pJjGFyOPZ7U01LD25w_K4fkpYn1"
+  url: "https://ctnoeyzthhemozomwimd.supabase.co",
+  publishableKey: "sb_publishable_iRYvW-kGx4yEkFNAZPW5Zg_lqF2lY25"
 };
 
 /* Identitas tampilan yang boleh disesuaikan. */
